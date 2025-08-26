@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Secim</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      background-color: #111;
+      color: white;
+      padding-top: 50px;
+    }
+
+    h1 {
+      font-size: 24px;
+    }
+
+    button {
+      font-size: 18px;
+      padding: 10px 20px;
+      margin: 10px;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    #evet {
+      background-color: green;
+      color: white;
+    }
+
+    #hayir {
+      background-color: red;
+      color: white;
+    }
+
+    #sonuc {
+      font-size: 40px;
+      color: cyan;
+      margin-top: 30px;
+    }
+
+    #gorsel {
+      margin-top: 20px;
+      display: none;
+      max-width: 300px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Evet mi Hayır mı?</h1>
+  <button id="evet" onclick="evetSecildi()">Evet</button>
+  <button id="hayir" onclick="hayirSecildi()">Hayır</button>
+
+  <div id="sonuc"></div>
+  <img id="gorsel" src="moreoskkalphuwaz.png" alt="Resim">
+
+  <script>
+    function evetSecildi() {
+      document.getElementById("sonuc").innerText = "OC BERKO";
+      document.getElementById("gorsel").style.display = "block";
+    }
+
+    function hayirSecildi() {
+      document.getElementById("sonuc").innerText = "";
+      document.getElementById("gorsel").style.display = "none";
+    }
+  </script>
+</body>
+</html>
